@@ -472,7 +472,7 @@ body .cta:active:not(:disabled){transform:translateY(3px) scale(.985);box-shadow
 #line-add-button{text-decoration:none}
 #copy-line-name-status{min-height:1.45em}
 #lead-form #privacy{font-size:12px;line-height:1.6}
-#lead-form .note[hidden]{display:none}
+#lead-form .note[hidden],#lead-form #privacy:empty{display:none}
 #lead-form .bands .choice{white-space:nowrap}
 #lead-form .answers input{z-index:2}
 .application-notice.is-visible .ticker{animation:unfold .54s var(--ease)}
